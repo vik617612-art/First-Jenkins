@@ -1,1 +1,15 @@
-this is jenkins first demo
+# Jenkins Pipeline Project
+
+## Overview
+This project demonstrates Jenkins CI/CD pipeline implementation.
+
+## Pipeline Stages
+1. Build
+2. Test
+3. Deploy
+
+## Tools Used
+- Jenkins
+- Git
+- GitHub
+- AWS EC2
